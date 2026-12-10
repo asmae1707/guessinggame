@@ -1,5 +1,5 @@
 # Guessing Game
 
-Date and time make was run: Wed Dec  9 09:37:22 +00 2026
+Date and time make was run: Thu Dec 10 11:30:51 +00 2026
 
-Number of lines of code in guessinggame.sh: 29
+Number of lines of code in guessinggame.sh: 33
